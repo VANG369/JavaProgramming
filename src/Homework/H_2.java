@@ -1,5 +1,7 @@
 package Homework;
 
+import java.util.Arrays;
+
 public class H_2 {
     public static void main(String[] args) {
         String name = "VANG";
@@ -9,10 +11,8 @@ public class H_2 {
         boolean isStudent = true;
 
         System.out.println("===== Information Student =====");
-        System.out.println("My name is " + name);
-        System.out.println("University " + university);
-        System.out.println("Score : " + gpa);
-        System.out.println("isStudent : " + isStudent);
-        System.out.println("===============================");
+        for (String s : Arrays.asList("My name is " + name, "Age: " + age, "University " + university, "Score : " + gpa, "isStudent : " + isStudent, "===============================")) {
+            System.out.println(s);
+        }
     }
 }
