@@ -7,7 +7,6 @@ public class StudentScoreCalculator {
         Scanner input = new Scanner(System.in);
 
         int totalScore = 0;
-        int score;
         double average;
 
         for (int i = 1; i <= 5; i++) {
