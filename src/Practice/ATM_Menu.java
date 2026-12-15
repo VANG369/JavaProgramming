@@ -7,7 +7,7 @@ public class ATM_Menu {
         Scanner input = new Scanner(System.in);
 
         double balance = 1000.00;
-        int choice;
+//        int choice;
 
         System.out.println("=========== ATM MENU ===========");
         System.out.println("1. Check Balance");
